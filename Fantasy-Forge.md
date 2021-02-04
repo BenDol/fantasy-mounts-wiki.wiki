@@ -1,4 +1,4 @@
-Getting started, download here right now this mod is only supported on forge, but we intend to add support for Fabric, etc very soon! We hope you enjoy everything that it has to offer.
+Getting started, download [here](https://www.curseforge.com/minecraft/mc-mods/fantasy-mounts). Right now this mod is only supported on forge, but we intend to add support for Fabric, etc very soon! We hope you enjoy everything that it has to offer.
 
 # How to Guides:
 
