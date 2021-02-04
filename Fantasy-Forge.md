@@ -3,6 +3,7 @@ Getting started, download here right now this mod is only supported on forge, bu
 # How to Guides:
 
 * [Golden Whistle (Horse Whistle)](Golden-Whistle-(Horse-Whistle))
+* [Unicorn: Two Seater Riding](Unicorn-Two-Seater-Riding)
 
 # Configuration
 
