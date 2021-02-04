@@ -1,5 +1,9 @@
 Getting started, download here right now this mod is only supported on forge, but we intend to add support for Fabric, etc very soon!
 
+# How to Guides:
+
+* Golden Whistle (Horse Whistle)
+
 # Configuration
 
 The main configuration file for Fantasy Mounts in found under /config/fantasy-common.toml
@@ -38,7 +42,3 @@ The main configuration file for Fantasy Mounts in found under /config/fantasy-co
 ```
 
 Flexible configurations for your modpack
-
-# How to Guides:
-
-Golden Whistle (Horse Whistle)
