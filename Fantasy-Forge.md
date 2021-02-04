@@ -4,6 +4,7 @@ Getting started, download here right now this mod is only supported on forge, bu
 
 * [Golden Whistle (Horse Whistle)](Golden-Whistle-(Horse-Whistle))
 * [Unicorn: Two Seater Riding](Unicorn-Two-Seater-Riding)
+* [Unicorn: Breeding](Unicorn-Breeding)
 
 # Configuration
 
