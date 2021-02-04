@@ -15,3 +15,7 @@ The Golden Whistle (also known as the Horse Whistle) is a craftable item that is
 ![Staying](https://i.imgur.com/tMSQeGf.png)
 
 ![Following](https://i.imgur.com/9SkKjct.png)
+
+## Video
+
+[![](http://img.youtube.com/vi/KSduTFQ4Veo/0.jpg)](http://www.youtube.com/watch?v=KSduTFQ4Veo "")
