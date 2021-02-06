@@ -2,7 +2,7 @@ The Golden Whistle (also known as the Horse Whistle) is a craftable item that is
 
 ## Crafting Recipe
 
-* 5 Gold Ingots
+* 5 [Gold Ingots](https://minecraft.gamepedia.com/Gold_Ingot)
 
 ![Recipe](https://i.imgur.com/2NXwyGk.png)
 
